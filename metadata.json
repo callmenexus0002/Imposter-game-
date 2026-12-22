@@ -1,0 +1,6 @@
+{
+  "name": "Imposter Neon Party",
+  "description": "Offline pass-and-play social deduction party game for groups. By Rudra, Shadow Legion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

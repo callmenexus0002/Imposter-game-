@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Card Background (Deep Midnight / Blue Gradient) -->
+    <path
+        android:pathData="M70,16 C30,16 16,30 16,70 L16,442 C16,482 30,496 70,496 L442,496 C482,496 496,482 496,442 L496,70 C496,30 482,16 442,16 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="256"
+                android:startY="16"
+                android:endX="256"
+                android:endY="496"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0D1630" />
+                <item android:offset="0.4" android:color="#080C1B" />
+                <item android:offset="1.0" android:color="#04060E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Outer Cyan Rim Border -->
+    <path
+        android:pathData="M70,16 C30,16 16,30 16,70 L16,442 C16,482 30,496 70,496 L442,496 C482,496 496,482 496,442 L496,70 C496,30 482,16 442,16 Z"
+        android:strokeWidth="3"
+        android:strokeColor="#1E3A8A" />
+
+    <!-- Top Spotlight Cone Beam -->
+    <path
+        android:pathData="M200,16 L312,16 L380,320 L132,320 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="256"
+                android:startY="16"
+                android:endX="256"
+                android:endY="320"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#5538BDF8" />
+                <item android:offset="0.6" android:color="#1A0284C7" />
+                <item android:offset="1.0" android:color="#00000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Background Shadow Crewmates Left (with glowing blue visors) -->
+    <!-- Far Left Crewmate -->
+    <path
+        android:pathData="M40,240 C40,190 65,165 95,165 C125,165 150,190 150,240 L150,290 L40,290 Z"
+        android:fillColor="#091124" />
+    <path
+        android:pathData="M70,205 C70,195 80,188 105,188 C130,188 140,195 140,205 C140,215 130,222 105,222 C80,222 70,215 70,205 Z"
+        android:fillColor="#1E3A5F" />
+    <path
+        android:pathData="M80,203 C80,198 90,193 108,193 C126,193 134,198 134,203 C134,208 126,213 108,213 C90,213 80,208 80,203 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Mid Left Crewmate -->
+    <path
+        android:pathData="M80,310 C80,240 110,210 150,210 C190,210 220,240 220,310 L220,360 L80,360 Z"
+        android:fillColor="#0F1B36" />
+    <path
+        android:pathData="M115,260 C115,248 128,240 162,240 C196,240 209,248 209,260 C209,272 196,280 162,280 C128,280 115,272 115,260 Z"
+        android:fillColor="#2563EB" />
+    <path
+        android:pathData="M125,258 C125,251 138,245 162,245 C186,245 199,251 199,258 C199,265 186,271 162,271 C138,271 125,265 125,258 Z"
+        android:fillColor="#60A5FA" />
+
+    <!-- Background Shadow Crewmates Right -->
+    <!-- Far Right Crewmate -->
+    <path
+        android:pathData="M362,240 C362,190 387,165 417,165 C447,165 472,190 472,240 L472,290 L362,290 Z"
+        android:fillColor="#091124" />
+    <path
+        android:pathData="M372,205 C372,195 382,188 407,188 C432,188 442,195 442,205 C442,215 432,222 407,222 C382,222 372,215 372,205 Z"
+        android:fillColor="#1E3A5F" />
+    <path
+        android:pathData="M378,203 C378,198 388,193 406,193 C424,193 432,198 432,203 C432,208 424,213 406,213 C388,213 378,208 378,203 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Mid Right Crewmate -->
+    <path
+        android:pathData="M292,310 C292,240 322,210 362,210 C402,210 432,240 432,310 L432,360 L292,360 Z"
+        android:fillColor="#0F1B36" />
+    <path
+        android:pathData="M303,260 C303,248 316,240 350,240 C384,240 397,248 397,260 C397,272 384,280 350,280 C316,280 303,272 303,260 Z"
+        android:fillColor="#2563EB" />
+    <path
+        android:pathData="M313,258 C313,251 326,245 350,245 C374,245 387,251 387,258 C387,265 374,271 350,271 C326,271 313,265 313,258 Z"
+        android:fillColor="#60A5FA" />
+
+    <!-- Top Center Shadow Crewmate Behind Red -->
+    <path
+        android:pathData="M196,170 C196,120 220,95 256,95 C292,95 316,120 316,170 L316,210 L196,210 Z"
+        android:fillColor="#091124" />
+    <path
+        android:pathData="M216,155 C216,145 226,138 256,138 C286,138 296,145 296,155 C296,165 286,172 256,172 C226,172 216,165 216,155 Z"
+        android:fillColor="#2563EB" />
+    <path
+        android:pathData="M226,153 C226,148 236,143 256,143 C276,143 286,148 286,153 C286,158 276,163 256,163 C236,163 226,158 226,153 Z"
+        android:fillColor="#93C5FD" />
+
+    <!-- Main Red Imposter Body -->
+    <path
+        android:pathData="M165,340 C165,160 210,65 330,65 C410,65 440,160 440,340 L165,340 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="230"
+                android:startY="65"
+                android:endX="370"
+                android:endY="340"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E46" />
+                <item android:offset="0.5" android:color="#DC143C" />
+                <item android:offset="1.0" android:color="#7F091F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Red Imposter Left Arm / Shoulder -->
+    <path
+        android:pathData="M135,275 C135,225 155,210 180,210 C205,210 225,235 225,285 L135,285 Z"
+        android:fillColor="#990B24" />
+    <path
+        android:pathData="M135,275 C135,235 150,220 170,220 C190,220 205,240 205,280 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="135"
+                android:startY="220"
+                android:endX="205"
+                android:endY="280"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#EF4444" />
+                <item android:offset="1.0" android:color="#991B1B" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Highlight on Red Head -->
+    <path
+        android:pathData="M245,72 C275,68 315,70 335,80 C310,75 275,76 245,84 Z"
+        android:fillColor="#FCA5A5" />
+
+    <!-- 3 Red Alert / Alarm Ticks Above Magnifying Glass -->
+    <path
+        android:pathData="M375,72 L388,40 L398,44 L385,76 Z"
+        android:fillColor="#EF4444" />
+    <path
+        android:pathData="M400,95 L430,68 L438,76 L408,103 Z"
+        android:fillColor="#EF4444" />
+    <path
+        android:pathData="M412,122 L446,110 L450,120 L416,132 Z"
+        android:fillColor="#EF4444" />
+
+    <!-- Magnifying Glass Outer Glow -->
+    <path
+        android:pathData="M305,200 A95,95 0 1,1 304.9,200"
+        android:strokeWidth="16"
+        android:strokeColor="#55EF4444" />
+
+    <!-- Magnifying Glass Handle -->
+    <path
+        android:pathData="M325,275 L365,340 L345,352 L305,287 Z"
+        android:fillColor="#1F151B" />
+
+    <!-- Magnifying Glass Red Metallic Rim -->
+    <path
+        android:pathData="M305,200 A88,88 0 1,1 304.9,200">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="230"
+                android:startY="120"
+                android:endX="380"
+                android:endY="280"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF4D6D" />
+                <item android:offset="0.3" android:color="#EF233C" />
+                <item android:offset="0.7" android:color="#D90429" />
+                <item android:offset="1.0" android:color="#590014" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Magnifying Glass Dark Red Lens -->
+    <path
+        android:pathData="M305,200 A75,75 0 1,1 304.9,200">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="250"
+                android:startY="140"
+                android:endX="360"
+                android:endY="260"
+                android:type="radial"
+                android:gradientRadius="75">
+                <item android:offset="0.0" android:color="#660012" />
+                <item android:offset="0.6" android:color="#3B000B" />
+                <item android:offset="1.0" android:color="#1A0005" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inside the Glass: Glowing Evil Red Imposter Eyes -->
+    <!-- Left Evil Eye (Slanted, Menacing) -->
+    <path
+        android:pathData="M272,205 C275,190 286,180 302,175 C295,192 284,204 272,205 Z"
+        android:fillColor="#FF0033" />
+    <path
+        android:pathData="M276,203 C278,193 286,183 298,179 C293,193 285,202 276,203 Z"
+        android:fillColor="#FF6680" />
+
+    <!-- Right Evil Eye (Slanted, Menacing) -->
+    <path
+        android:pathData="M358,205 C355,190 344,180 328,175 C335,192 346,204 358,205 Z"
+        android:fillColor="#FF0033" />
+    <path
+        android:pathData="M354,203 C352,193 344,183 332,179 C337,193 345,202 354,203 Z"
+        android:fillColor="#FF6680" />
+
+    <!-- Magnifying Glass Glass Rim Reflection Highlight -->
+    <path
+        android:pathData="M260,145 C285,130 330,132 355,148 C335,138 290,136 260,145 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Dark Vignette Bar Behind Text -->
+    <path
+        android:pathData="M16,270 L496,270 L496,496 L16,496 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="256"
+                android:startY="270"
+                android:endX="256"
+                android:endY="496"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#0004060E" />
+                <item android:offset="0.25" android:color="#E604060E" />
+                <item android:offset="1.0" android:color="#FF04060E" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- "IMPOSTER" Distressed White Text Artwork Layer -->
+    <!-- I -->
+    <path android:pathData="M65,372 L83,369 L78,414 L60,417 Z" android:fillColor="#FFFFFF" />
+    <!-- M -->
+    <path android:pathData="M92,416 L98,367 L117,398 L136,364 L142,413 L126,415 L124,386 L113,404 L103,388 L102,415 Z" android:fillColor="#FFFFFF" />
+    <!-- P -->
+    <path android:pathData="M152,415 L158,365 L186,363 C198,362 205,370 203,382 C201,394 192,400 180,401 L168,402 L166,414 Z M169,390 L181,389 C187,388 190,385 191,381 C192,377 189,374 183,375 L171,376 Z" android:fillColor="#FFFFFF" />
+    <!-- O -->
+    <path android:pathData="M228,360 C244,359 256,370 254,386 C252,402 239,414 223,415 C207,416 195,405 197,389 C199,373 212,361 228,360 Z M226,373 C218,374 212,380 211,388 C210,396 215,402 224,402 C232,401 238,395 239,387 C240,379 235,373 226,373 Z" android:fillColor="#FFFFFF" />
+    <!-- S -->
+    <path android:pathData="M278,358 C289,357 298,361 300,369 L287,372 C286,368 282,366 277,367 C272,367 269,370 270,374 C271,378 276,380 283,383 C294,387 301,392 299,401 C297,410 287,415 275,415 C263,415 254,410 252,401 L266,399 C267,404 271,406 277,406 C282,406 285,403 286,399 C287,395 283,393 275,390 C265,386 257,381 259,372 C261,363 268,358 278,358 Z" android:fillColor="#FFFFFF" />
+    <!-- T -->
+    <path android:pathData="M304,364 L340,361 L338,373 L328,374 L323,414 L307,415 L312,375 L303,376 Z" android:fillColor="#FFFFFF" />
+    <!-- E -->
+    <path android:pathData="M346,414 L352,361 L384,359 L383,371 L365,372 L363,383 L379,382 L378,394 L362,395 L360,403 L381,402 L380,413 Z" android:fillColor="#FFFFFF" />
+    <!-- R -->
+    <path android:pathData="M394,414 L400,360 L426,358 C438,357 445,364 443,376 C442,385 435,391 426,393 L443,412 L424,413 L410,396 L409,396 L407,414 Z M411,385 L422,384 C427,383 430,380 431,376 C432,372 429,369 424,370 L413,371 Z" android:fillColor="#FFFFFF" />
+
+    <!-- "EXPOSED" Bold Graffiti Red Text Artwork Layer -->
+    <!-- E -->
+    <path android:pathData="M80,470 L86,423 L122,420 L121,432 L101,434 L99,443 L116,442 L115,453 L98,454 L96,462 L120,460 L119,471 Z" android:fillColor="#FF1E46" />
+    <!-- X -->
+    <path android:pathData="M128,470 L146,444 L131,421 L148,420 L158,437 L168,419 L184,418 L168,443 L186,467 L169,468 L157,450 L145,469 Z" android:fillColor="#FF1E46" />
+    <!-- P -->
+    <path android:pathData="M192,468 L198,420 L226,418 C238,417 245,425 243,436 C241,448 232,454 220,455 L208,456 L206,468 Z M209,445 L221,444 C227,443 230,440 231,436 C232,432 229,429 223,430 L211,431 Z" android:fillColor="#FF1E46" />
+    <!-- O with Target Reticle Crosshairs -->
+    <path android:pathData="M272,416 C288,415 300,426 298,442 C296,458 283,470 267,471 C251,472 239,461 241,445 C243,429 256,417 272,416 Z M270,429 C262,430 256,436 255,444 C254,452 259,458 268,458 C276,457 282,451 283,443 C284,435 279,429 270,429 Z" android:fillColor="#FF1E46" />
+    <!-- Target Crosshairs inside 'O' -->
+    <path android:pathData="M268,432 L270,432 L270,455 L268,455 Z" android:fillColor="#FF1E46" />
+    <path android:pathData="M257,443 L281,443 L281,445 L257,445 Z" android:fillColor="#FF1E46" />
+    <!-- S -->
+    <path android:pathData="M322,414 C333,413 342,417 344,425 L331,428 C330,424 326,422 321,423 C316,423 313,426 314,430 C315,434 320,436 327,439 C338,443 345,448 343,457 C341,466 331,471 319,471 C307,471 298,466 296,457 L310,455 C311,460 315,462 321,462 C326,462 329,459 330,455 C331,451 327,449 319,446 C309,442 301,437 303,428 C305,419 312,414 322,414 Z" android:fillColor="#FF1E46" />
+    <!-- E -->
+    <path android:pathData="M352,470 L358,420 L391,418 L390,430 L372,431 L370,441 L387,440 L386,451 L369,452 L367,460 L391,458 L390,469 Z" android:fillColor="#FF1E46" />
+    <!-- D -->
+    <path android:pathData="M400,469 L406,419 L430,417 C445,416 456,425 454,442 C452,459 440,468 423,469 Z M417,457 L426,456 C435,455 440,448 441,443 C442,435 437,428 428,429 L419,430 Z" android:fillColor="#FF1E46" />
+
+    <!-- Red Brush Underline Swipe -->
+    <path
+        android:pathData="M140,480 C220,473 340,471 410,477 C340,483 230,484 140,480 Z"
+        android:fillColor="#FF1E46" />
+</vector>

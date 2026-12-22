@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top Spotlight Cone (Soft Cyan / Blue) -->
+    <path
+        android:pathData="M44,18 L64,18 L76,68 L32,68 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="18"
+                android:endX="54"
+                android:endY="68"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#4D22D3EE" />
+                <item android:offset="1.0" android:color="#00000000" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Background Shadow Crewmates Left & Right -->
+    <path android:pathData="M24,48 C24,38 30,32 38,32 C46,32 52,38 52,48 L52,60 L24,60 Z" android:fillColor="#0B1328" />
+    <path android:pathData="M31,42 C31,39 34,37 40,37 C46,37 49,39 49,42 C49,45 46,47 40,47 C34,47 31,45 31,42 Z" android:fillColor="#38BDF8" />
+
+    <path android:pathData="M56,48 C56,38 62,32 70,32 C78,32 84,38 84,48 L84,60 L56,60 Z" android:fillColor="#0B1328" />
+    <path android:pathData="M63,42 C63,39 66,37 72,37 C78,37 81,39 81,42 C81,45 78,47 72,47 C66,47 63,45 63,42 Z" android:fillColor="#38BDF8" />
+
+    <!-- Imposter Body (Crimson Danger Theme) -->
+    <path
+        android:pathData="M35,76 C35,46 45,26 68,26 C85,26 91,46 91,76 L35,76 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="48"
+                android:startY="26"
+                android:endX="76"
+                android:endY="76"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FF1E46" />
+                <item android:offset="0.6" android:color="#DC143C" />
+                <item android:offset="1.0" android:color="#7F091F" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Top Highlight -->
+    <path android:pathData="M51,28 C57,27 65,27 69,30 C64,29 57,29 51,31 Z" android:fillColor="#FCA5A5" />
+
+    <!-- 3 Red Alert Ticks Above Glass -->
+    <path android:pathData="M77,28 L80,21 L82,22 L79,29 Z" android:fillColor="#EF4444" />
+    <path android:pathData="M83,33 L89,27 L91,29 L85,35 Z" android:fillColor="#EF4444" />
+    <path android:pathData="M86,39 L93,36 L94,38 L87,41 Z" android:fillColor="#EF4444" />
+
+    <!-- Magnifying Glass Glow & Rim (Crimson Red) -->
+    <path
+        android:pathData="M64,52 A18,18 0 1,1 63.9,52"
+        android:strokeWidth="3.2"
+        android:strokeColor="#FF4D6D" />
+
+    <!-- Magnifying Glass Dark Red Lens -->
+    <path
+        android:pathData="M64,52 A16,16 0 1,1 63.9,52"
+        android:fillColor="#220006" />
+
+    <!-- Glowing Evil Red Imposter Eyes -->
+    <path android:pathData="M57,53 C58,50 60,47 64,46 C62,50 60,53 57,53 Z" android:fillColor="#FF0033" />
+    <path android:pathData="M74,53 C73,50 71,47 67,46 C69,50 71,53 74,53 Z" android:fillColor="#FF0033" />
+
+    <!-- Lens Reflection -->
+    <path android:pathData="M55,41 C60,38 68,38 73,42 C69,40 61,39 55,41 Z" android:fillColor="#FFFFFF" />
+
+    <!-- Magnifying Glass Handle -->
+    <path android:pathData="M68,67 L76,80 L73,82 L65,69 Z" android:fillColor="#1F151B" />
+
+    <!-- IMPOSTER Mini Label Under Character -->
+    <path android:pathData="M30,83 L78,83 L78,89 L30,89 Z" android:fillColor="#CC090A16" />
+    <path android:pathData="M36,87 L40,87 L39,84 L37,84 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M43,87 L44,84 L46,86 L48,84 L49,87 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M52,87 L53,84 L56,84 C58,84 58,85 58,86 C58,87 56,87 54,87 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M60,85 C60,84 62,84 63,84 C65,84 65,85 65,86 C65,87 64,87 63,87 C61,87 60,86 60,85 Z" android:fillColor="#FFFFFF" />
+    <path android:pathData="M67,84 L72,84 L70,87 L69,87 Z" android:fillColor="#FF1E46" />
+</vector>
